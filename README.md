@@ -4,14 +4,14 @@
 A console-based hotel room booking application developed using Core Java and MySQL.
 The system allows users to search hotels by city, view available rooms, and perform room booking operations.
 
-- Hotel Manager
+- Hotel Manager:
    Create and manage your hotel profile
    Add room types (AC/Non-AC) with pricing
    Update availability in real-time
    View and manage bookings
    Access performance analytics
 
-- Hotel Customer
+- Hotel Customer:
   Search hotels by location
   Compare room types and prices
   Book rooms instantly
